@@ -1,4 +1,4 @@
-// DOM Elements
+"// DOM Elements
 const startScreen = document.getElementById("start-screen");
 const quizScreen = document.getElementById("quiz-screen");
 const resultScreen = document.getElementById("result-screen");
@@ -167,7 +167,7 @@ function showResults() {
       image: "images/jawad.jpg"
     },
     Soufiane: {
-      description: "I know it's you Hajar lol, who else would get him ;;",
+      description: "I know it's you Hajar lol, get out",
       image: "images/soufiane.png"
     },
     Chraibi: {
